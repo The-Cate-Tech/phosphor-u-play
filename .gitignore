@@ -1,0 +1,15 @@
+.gradle/
+build/
+app/build/
+app/.cxx/
+local.properties
+keystore.properties
+# fetched by scripts/fetch-u-parts.sh (pinned, checked against SHA-256)
+app/libs/
+voice/src/main/assets/voice/
+app/src/main/assets/licenses/litert-lm/
+.kotlin/
+dist/
+notes.md
+# Paparazzi writes here; the copies the README shows are in docs/screenshots
+app/src/test/snapshots/
